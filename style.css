@@ -1,0 +1,25 @@
+body{
+font-family: Arial, sans-serif;
+margin:40px;
+background:#111;
+color:#eee;
+}
+
+header{
+margin-bottom:40px;
+}
+
+h1{
+font-size:40px;
+}
+
+section{
+margin-top:40px;
+}
+
+.game{
+margin-top:20px;
+padding:15px;
+background:#222;
+border-radius:8px;
+}
